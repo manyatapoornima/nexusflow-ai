@@ -1,0 +1,10 @@
+[
+  {
+    "scenario_type": "Transit Emergency",
+    "input": "Train number 12956, Jaipur Express ke Coach B3 mein bohot saare unauthorized passengers ghus aaye hain aur seat par baithne nahi de rahe. RPF ko turant bhejo, bheed bohot zyada badh gayi hai."
+  },
+  {
+    "scenario_type": "Civic Grievance",
+    "input": "Malviya Nagar sector block ki main road par bade-bade potholes ho rakhe hain aur kachra pichle teen din se uthaya nahi gaya hai. Poori colony mein badboo aa rhi h."
+  }
+]
